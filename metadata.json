@@ -1,0 +1,6 @@
+{
+  "name": "CampusGenie",
+  "description": "ChatGPT-style AI campus assistant with Express backend, server-side Gemini intelligence, and MongoDB Atlas persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

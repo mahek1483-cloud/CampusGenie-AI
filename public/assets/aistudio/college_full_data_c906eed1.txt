@@ -1,0 +1,100 @@
+SUNRISE INSTITUTE OF TECHNOLOGY AND SCIENCE (SITS)
+ALL DATA IS FICTIONAL - FOR A STUDENT PROJECT ONLY
+
+== COURSES ==
+B.Tech CSE (4 years, Rs 60000 per semester, Block A, HOD Dr. Meera Rao)
+BCA (3 years, Rs 35000 per semester, Block B, HOD Prof. Arjun Nair)
+BA (3 years, Rs 15000 per semester, Block C, HOD Dr. Kavita Sharma)
+B.Com (3 years, Rs 20000 per semester, Block D, HOD Prof. Imran Khan)
+BBA (3 years, Rs 30000 per semester, Block D, HOD Dr. Neha Iyer)
+B.Sc (3 years, Rs 18000 per semester, Block E, HOD Dr. Suresh Patil)
+
+== SUBJECTS (SAMPLE: B.TECH SEMESTER 4, OTHERS SEMESTER 2) ==
+B.Tech CSE: CS401 Data Structures and Algorithms; CS402 Database Management Systems; CS403 Operating Systems; CS404 Web Development; MA401 Discrete Mathematics.
+BCA: BCA201 C++ Programming; BCA202 Data Structures; BCA203 Computer Networks; BCA204 Mathematics; BCA205 Communication English.
+BA: BA201 English Literature; BA202 Indian History; BA203 Political Science; BA204 Economics; BA205 Hindi.
+B.Com: BC201 Financial Accounting; BC202 Business Law; BC203 Business Economics; BC204 Business Statistics; BC205 Business Communication.
+BBA: BB201 Principles of Management; BB202 Marketing; BB203 Accounting; BB204 Organisational Behaviour; BB205 Business Mathematics.
+B.Sc: BS201 Physics; BS202 Chemistry; BS203 Mathematics; BS204 Computer Basics; BS205 Environmental Science.
+
+== CLASS TIMETABLES ==
+Periods in order: 9-10, 10-11, 11:15-12:15, 1:15-2:15, 2:30-4:30.
+
+B.Tech CSE Semester 4
+Monday: DSA, DBMS, OS, Maths, Web Lab
+Tuesday: OS, DSA, Web Dev, DBMS, DSA Lab
+Wednesday: Maths, OS, DBMS, DSA, Library
+Thursday: DBMS, Web Dev, Maths, OS, DBMS Lab
+Friday: DSA, Maths, Web Dev, Seminar, Sports
+
+BCA Semester 2
+Monday: C++, DS, Networks, Maths, C++ Lab
+Tuesday: DS, Maths, English, C++, DS Lab
+Wednesday: Networks, C++, DS, English, Library
+Thursday: Maths, Networks, C++, DS, Network Lab
+Friday: English, DS, Maths, Seminar, Sports
+
+BA Semester 2
+Monday: English, History, Pol Science, Economics, Library
+Tuesday: History, Hindi, English, Pol Science, Debate Club
+Wednesday: Economics, English, Hindi, History, Tutorial
+Thursday: Pol Science, Economics, History, Hindi, Library
+Friday: Hindi, Pol Science, Economics, Seminar, Sports
+
+B.Com Semester 2
+Monday: Accounting, Law, Economics, Statistics, Tutorial
+Tuesday: Statistics, Accounting, Communication, Law, Computer Lab
+Wednesday: Economics, Statistics, Accounting, Communication, Library
+Thursday: Law, Communication, Statistics, Accounting, Tutorial
+Friday: Accounting, Economics, Law, Seminar, Sports
+
+BBA Semester 2
+Monday: Management, Marketing, Accounting, OB, Case Study
+Tuesday: Marketing, Maths, Management, Accounting, Presentation Lab
+Wednesday: OB, Accounting, Maths, Marketing, Library
+Thursday: Maths, OB, Marketing, Management, Case Study
+Friday: Accounting, Management, OB, Seminar, Sports
+
+B.Sc Semester 2
+Monday: Physics, Chemistry, Maths, Computer, Physics Lab
+Tuesday: Maths, Physics, EVS, Chemistry, Chemistry Lab
+Wednesday: Chemistry, Computer, Physics, Maths, Library
+Thursday: EVS, Maths, Chemistry, Physics, Computer Lab
+Friday: Computer, EVS, Maths, Seminar, Sports
+
+== RULES ==
+College timing: Monday to Friday, 9:00 AM to 4:30 PM.
+Attendance: Minimum 75% in each subject to sit for the semester exam.
+Medical leave: Submit a certificate to the class coordinator within 7 days of returning.
+ID card: Compulsory. Duplicate card costs Rs 200.
+Marks: Internal 40, semester exam 60. Passing needs 40 out of 100.
+Anti-ragging: Ragging is banned. Report to Room 105, Block A.
+Fees: Due by 15 January 2027. Late fee is Rs 100 per day.
+
+== FACILITIES ==
+Library: 8:30 AM to 6:00 PM. 3 books for 14 days. Fine Rs 5 per book per day.
+Canteen: 8:30 AM to 5:00 PM. Lunch break 12:15 to 1:15.
+Hostel: Separate hostels for boys and girls. Rs 40000 per semester including food. Gate closes at 9:00 PM.
+Bus: 6 routes. Buses reach at 8:45 AM and leave at 4:45 PM. Rs 8000 per semester.
+Wi-Fi: Available on campus. Login with student ID.
+Medical room: Block A ground floor, 9 AM to 4:30 PM.
+Placement Cell: Block A, Room 210. Final year students register in July.
+Scholarship: Merit scholarship for students with 85% or more. Apply at the office by 31 January 2027.
+Clubs: Coding, Debate, Music, Dance, Photography, NSS.
+
+== EVENTS 2027 ==
+8 January: AI Workshop, 10 AM, Seminar Hall, CSE Department.
+15 January: Coding Contest, 2 PM, Computer Lab 2, Coding Club.
+22 January: Career Guidance Talk, 11 AM, Auditorium, Placement Cell.
+26 January: Republic Day Celebration, 8 AM, Main Ground, open to all.
+29 January: Debate Competition, 1 PM, Seminar Hall, Debate Club.
+5 February: Hackathon, 9 AM, Innovation Lab, Coding Club.
+12 February: Annual Sports Day, 9 AM, Sports Ground, Sports Office.
+19 February: Business Plan Contest, 11 AM, Block D Hall, BBA Department.
+26 February: Science Exhibition, 10 AM, Block E, B.Sc Department.
+12 March: Cultural Fest, 10 AM, Auditorium, Music and Dance Clubs.
+
+== EXAM SCHEDULE 2027 (ALL COURSES) ==
+Internal Test 1: 8 to 10 February.
+Internal Test 2: 22 to 24 March.
+Semester exams start: 3 May.
