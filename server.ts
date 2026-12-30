@@ -326,18 +326,71 @@ app.post('/api/auth/register', async (req, res) => {
   }
 });
 
-// Student Login (only students allowed on this route)
+// Student Login (auto-creates a new student account if the email is not yet registered)
 app.post('/api/auth/student-login', async (req, res) => {
   if (!ensureAuthDbAvailable(res, true)) return;
   try {
     const { email, password } = req.body || {};
     const normalized = normalizeEmail(email);
 
-    if (!isValidEmail(normalized) || typeof password !== 'string' || !password) {
-      return res.status(400).json({ error: 'Please enter your email and password.' });
+    if (
+      !isValidEmail(normalized) ||
+      normalized.length > 254 ||
+      typeof password !== 'string' ||
+      !password
+    ) {
+      return res.status(400).json({ error: 'Please enter a valid email and password.' });
     }
 
-    const user = await getUserByEmail(normalized);
+    // Never allow student sign-in or auto-creation with the configured admin email
+    if (isEnvAdminConfigured() && normalized === normalizeEmail(process.env.ADMIN_EMAIL)) {
+      return res.status(401).json({ error: 'Invalid student email or password.' });
+    }
+
+    let user = await getUserByEmail(normalized);
+
+    if (!user) {
+      if (password.length < 6) {
+        return res.status(400).json({
+          error: 'Password must be at least 6 characters long to create a new student account.',
+        });
+      }
+
+      const localPart = normalized.split('@')[0] || '';
+      const cleanedName = localPart
+        .replace(/[._-]+/g, ' ')
+        .replace(/[^a-zA-Z0-9 ]/g, '')
+        .replace(/\s+/g, ' ')
+        .trim()
+        .slice(0, 80);
+      const displayName =
+        cleanedName.length >= 2
+          ? cleanedName.replace(/\b\w/g, (ch) => ch.toUpperCase())
+          : 'Student';
+
+      try {
+        user = await createStudentUser({
+          name: displayName,
+          email: normalized,
+          password,
+        });
+        const safeUser = sanitizeUser(user);
+        const token = signAuthToken(safeUser);
+        return res.json({ token, user: safeUser });
+      } catch (createErr: any) {
+        const msg = createErr?.message || '';
+        if (msg.includes('reserved')) {
+          return res.status(401).json({ error: 'Invalid student email or password.' });
+        }
+        if (msg.includes('exists')) {
+          // Concurrent request created the account first; fall through to normal verification
+          user = await getUserByEmail(normalized);
+        } else {
+          throw createErr;
+        }
+      }
+    }
+
     if (!user || user.role !== 'student') {
       return res.status(401).json({ error: 'Invalid student email or password.' });
     }
